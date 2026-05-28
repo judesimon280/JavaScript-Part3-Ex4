@@ -1,0 +1,53 @@
+
+
+function validateLogin() {
+
+    // Get username and password values
+    const username = document.getElementById("username").value;
+    const password = document.getElementById("password").value;
+
+    // Check credentials
+    if (username === "admin" && password === "password123") {
+
+        // Redirect to home page
+        window.location.href = "index.html";
+
+    } else {
+
+        // Show modal if credentials are incorrect
+        document.getElementById("errorModal").style.display = "block";
+    }
+}
+
+
+// ==========================
+// DISMISS MODAL
+// ==========================
+
+function dismissModal() {
+
+    document.getElementById("errorModal").style.display = "none";
+
+}
+
+
+// ==========================
+// TOGGLE SIDEBAR NAVIGATION
+// ==========================
+
+function toggleNav() {
+
+    const sidebar = document.getElementById("sidebar");
+
+    // Toggle sidebar width
+    if (sidebar.style.width === "250px") {
+
+        sidebar.style.width = "0";
+
+    } else {
+
+        sidebar.style.width = "250px";
+
+    }
+
+}
